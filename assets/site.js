@@ -48,7 +48,7 @@ var CONFIG = {
         '<a href="'+root+'portfolio.html"'+cur('portfolio')+'>레퍼런스</a>'+
         '<a href="'+root+'careers.html"'+cur('careers')+'>채용</a>'+
       '</nav>'+
-      '<div class="ctas"><a class="btn red sm" href="'+root+'inquiry.html?type=sample">무료 샘플 받기</a></div>'+
+      '<div class="ctas"><a class="btn red sm" href="'+root+'inquiry.html?type=bep">무료 상담 신청</a></div>'+
     '</div></header>';
   }
 
@@ -59,16 +59,16 @@ var CONFIG = {
       '<div class="ft-grid"><div><a class="logo" href="'+(root||'./')+'">AD Lab</a><p class="small" style="margin-top:14px">Video Ad Creative Production</p></div>'+
       '<div class="ft-cols">'+
         '<div><b>회사소개</b><a href="'+root+'about.html">회사소개</a><a href="'+root+'careers.html">채용</a></div>'+
-        '<div><b>서비스</b><a href="'+root+'services.html">광고 소재 제작</a><a href="'+root+'ads.html">광고 운영</a><a href="'+root+'web.html">홈페이지·상세페이지</a></div>'+
+        '<div><b>서비스</b><a href="'+root+'services.html">소재 제작 + 광고 운영</a><a href="'+root+'ads.html">광고 운영</a><a href="'+root+'web.html">홈페이지·상세페이지</a></div>'+
         '<div><b>칼럼</b><a href="'+root+'blog/index.html">칼럼 전체</a></div>'+
         '<div><b>레퍼런스</b><a href="'+root+'portfolio.html">성과 사례</a></div>'+
         '<div><b>문의</b><a href="mailto:help@adlab.ai.kr">help@adlab.ai.kr</a></div>'+
       '</div></div>'+
-      '<div class="ft-bottom"><div class="ft-links"><a href="'+root+'inquiry.html?type=consult">제작 문의 <span>↗</span></a><a href="'+root+'services.html">서비스 소개 <span>↗</span></a></div><div class="ft-mark" aria-hidden="true">AD Lab</div></div>'+
+      '<div class="ft-bottom"><div class="ft-links"><a href="'+root+'inquiry.html?type=bep">무료 상담 신청 <span>↗</span></a><a href="'+root+'services.html">서비스 소개 <span>↗</span></a></div><div class="ft-mark" aria-hidden="true">AD Lab</div></div>'+
       '<address class="ft-addr"><span>서울특별시 강남구 강남대로 338</span></address>'+
       '<p class="copy"><span>© AD Lab. All rights reserved.</span><a href="#privacy" data-privacy>개인정보 처리방침</a></p>'+
     '</div></footer>';
-    var PRIVACY='<h2 class="pv-t">개인정보 처리방침</h2><p class="pv-lead">주식회사 어베일은 개인정보 보호법 등 관계 법령을 준수하며 이용자의 개인정보를 안전하게 보호합니다.</p><h2>1. 개인정보의 처리 목적</h2><p>제작 문의 접수와 상담, 샘플 제작 및 결과 안내, 회사·서비스 소개자료와 견적 제공을 위해 개인정보를 처리합니다. 별도로 동의한 경우에만 회사 소식, 이벤트 등 광고성 정보를 제공합니다.</p><h2>2. 처리하는 개인정보 항목</h2><p>문의 과정에서 브랜드(회사)명, 담당자명, 연락처, 이메일, 제품·쇼핑몰 링크, 월 광고 예산, 문의 내용, 샘플 제작용 소스(기존 소재, 제품 이미지 등)가 수집될 수 있습니다.</p><h2>3. 처리 및 보유 기간</h2><p>개인정보는 수집·이용 목적 달성 시 지체 없이 파기합니다. 문의·상담 정보는 접수일로부터 1년 보관 후 파기하며, 관계 법령에 따라 보존할 필요가 있는 경우에는 해당 기간 동안 분리하여 보관합니다. 샘플 제작용으로 받은 소스는 샘플 제작 후 폐기합니다.</p><h2>4. 개인정보의 제3자 제공</h2><p>회사는 원칙적으로 정보주체의 개인정보를 제3자에게 제공하지 않습니다. 동의가 있거나 법령에 특별한 규정이 있는 경우에만 제공합니다.</p><h2>5. 처리업무의 위탁</h2><p>원활한 서비스 제공을 위하여 문의 접수와 데이터 저장 업무를 Google LLC(Google Forms)에 위탁하고 있으며, 호스팅 등 일부 업무를 추가로 위탁할 수 있습니다. 수탁자가 개인정보를 안전하게 처리하도록 관리·감독합니다.</p><h2>6. 파기 절차 및 방법</h2><p>보유 기간 경과 또는 처리 목적 달성 시 전자적 파일은 복구할 수 없는 방식으로 삭제하고 종이 문서는 분쇄 또는 소각합니다.</p><h2>7. 정보주체의 권리</h2><p>정보주체는 개인정보 열람, 정정·삭제, 처리정지, 동의 철회를 요청할 수 있으며 회사는 관계 법령에 따라 지체 없이 조치합니다.</p><h2>8. 안전성 확보 조치</h2><p>회사는 접근 권한 관리, 접근 통제, 전송구간 암호화(HTTPS) 등 기술적·관리적 보호조치를 시행합니다.</p><h2>9. 쿠키 및 분석 도구</h2><p>현재 이 웹사이트는 이용자 추적을 위한 쿠키나 분석 도구를 사용하지 않습니다. 도입하는 경우 본 방침을 통해 알려 드리며, 이용자는 브라우저 설정으로 쿠키 저장을 거부할 수 있습니다.</p><h2>10. 개인정보 보호책임자</h2><p>개인정보 보호 관련 문의는 홈페이지 제작 문의를 통해 접수할 수 있으며 회사는 신속하게 답변하고 처리하겠습니다.</p><h2>11. 권익침해 구제방법</h2><p>개인정보 침해에 대한 신고나 상담이 필요한 경우 개인정보침해 신고센터, 개인정보 분쟁조정위원회 등 관계 기관에 문의할 수 있습니다.</p><h2>12. 방침의 변경</h2><p>본 방침은 2026년 10월 18일부터 시행합니다. 법령 또는 서비스 변경에 따라 내용이 변경될 경우 홈페이지를 통해 공지합니다.</p>';
+    var PRIVACY='<h2 class="pv-t">개인정보 처리방침</h2><p class="pv-lead">주식회사 어베일은 개인정보 보호법 등 관계 법령을 준수하며 이용자의 개인정보를 안전하게 보호합니다.</p><h2>1. 개인정보의 처리 목적</h2><p>제작·대행 문의 접수와 상담, 소재 제작 및 결과 안내, 회사·서비스 소개자료와 견적 제공을 위해 개인정보를 처리합니다. 별도로 동의한 경우에만 회사 소식, 이벤트 등 광고성 정보를 제공합니다.</p><h2>2. 처리하는 개인정보 항목</h2><p>문의 과정에서 브랜드(회사)명, 담당자명, 연락처, 이메일, 제품·쇼핑몰 링크, 월 광고 예산, 문의 내용, 소재 제작용 소스(기존 소재, 제품 이미지 등)가 수집될 수 있습니다.</p><h2>3. 처리 및 보유 기간</h2><p>개인정보는 수집·이용 목적 달성 시 지체 없이 파기합니다. 문의·상담 정보는 접수일로부터 1년 보관 후 파기하며, 관계 법령에 따라 보존할 필요가 있는 경우에는 해당 기간 동안 분리하여 보관합니다. 소재 제작용으로 받은 소스는 제작 목적이 끝나면 폐기합니다.</p><h2>4. 개인정보의 제3자 제공</h2><p>회사는 원칙적으로 정보주체의 개인정보를 제3자에게 제공하지 않습니다. 동의가 있거나 법령에 특별한 규정이 있는 경우에만 제공합니다.</p><h2>5. 처리업무의 위탁</h2><p>원활한 서비스 제공을 위하여 문의 접수와 데이터 저장 업무를 Google LLC(Google Forms)에 위탁하고 있으며, 호스팅 등 일부 업무를 추가로 위탁할 수 있습니다. 수탁자가 개인정보를 안전하게 처리하도록 관리·감독합니다.</p><h2>6. 파기 절차 및 방법</h2><p>보유 기간 경과 또는 처리 목적 달성 시 전자적 파일은 복구할 수 없는 방식으로 삭제하고 종이 문서는 분쇄 또는 소각합니다.</p><h2>7. 정보주체의 권리</h2><p>정보주체는 개인정보 열람, 정정·삭제, 처리정지, 동의 철회를 요청할 수 있으며 회사는 관계 법령에 따라 지체 없이 조치합니다.</p><h2>8. 안전성 확보 조치</h2><p>회사는 접근 권한 관리, 접근 통제, 전송구간 암호화(HTTPS) 등 기술적·관리적 보호조치를 시행합니다.</p><h2>9. 쿠키 및 분석 도구</h2><p>현재 이 웹사이트는 이용자 추적을 위한 쿠키나 분석 도구를 사용하지 않습니다. 도입하는 경우 본 방침을 통해 알려 드리며, 이용자는 브라우저 설정으로 쿠키 저장을 거부할 수 있습니다.</p><h2>10. 개인정보 보호책임자</h2><p>개인정보 보호 관련 문의는 홈페이지 제작 문의를 통해 접수할 수 있으며 회사는 신속하게 답변하고 처리하겠습니다.</p><h2>11. 권익침해 구제방법</h2><p>개인정보 침해에 대한 신고나 상담이 필요한 경우 개인정보침해 신고센터, 개인정보 분쟁조정위원회 등 관계 기관에 문의할 수 있습니다.</p><h2>12. 방침의 변경</h2><p>본 방침은 2026년 10월 18일부터 시행합니다. 법령 또는 서비스 변경에 따라 내용이 변경될 경우 홈페이지를 통해 공지합니다.</p>';
     var pv=document.createElement('div'); pv.className='pv'; pv.setAttribute('role','dialog'); pv.setAttribute('aria-modal','true'); pv.hidden=true;
     pv.innerHTML='<div class="pv-box"><button class="pv-x" type="button" aria-label="닫기">×</button><div class="pv-body legal">'+PRIVACY+'</div></div>';
     document.body.appendChild(pv);
@@ -83,7 +83,7 @@ var CONFIG = {
   function tile(s,i){
     var t = el('div','tile');
     if (s.video){ var v=el('video'); v.src=root+s.video+'?v='+V; v.poster=root+s.poster+'?v='+V; v.muted=true; v.loop=true; v.autoplay=true; v.playsInline=true; v.setAttribute('muted',''); v.setAttribute('playsinline',''); t.appendChild(v); }
-    else { var im=el('img'); im.src=root+s.poster+'?v='+V; im.alt='광고 소재 샘플 '+(i+1); im.loading='lazy'; t.appendChild(im); }
+    else { var im=el('img'); im.src=root+s.poster+'?v='+V; im.alt='광고 소재 '+(i+1); im.loading='lazy'; t.appendChild(im); }
     return t;
   }
   var reel = document.querySelector('[data-reel]');
@@ -280,8 +280,14 @@ var CONFIG = {
   var t=document.getElementById('pfTabs'); if(!t) return;
   t.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return; [].forEach.call(t.children,function(x){x.classList.toggle('on',x===b);}); var f=b.getAttribute('data-f'); [].forEach.call(document.querySelectorAll('.case'),function(c){ var m=c.querySelector('.meta'); var cat=m?m.textContent:''; c.style.display=(f==='all'||cat.indexOf(f)>-1)?'':'none'; }); }); })();
 
-(function(){ var bs=[].slice.call(document.querySelectorAll('.pc')); if(!bs.length) return; var res=document.querySelector('.pchk-res'), n=document.getElementById('pcn');
-  bs.forEach(function(b){ b.addEventListener('click',function(){ b.setAttribute('aria-pressed', b.getAttribute('aria-pressed')==='true'?'false':'true'); var c=bs.filter(function(x){return x.getAttribute('aria-pressed')==='true';}).length; n.textContent=c; res.hidden=c===0; }); }); })();
+(function(){ var bs=[].slice.call(document.querySelectorAll('.pc')); if(!bs.length) return; var res=document.querySelector('.pchk-res'), n=document.getElementById('pcmsg'); var M=['',
+ '<strong>1개</strong>만 해당돼도, 그만큼 광고비는 새고 있습니다.',
+ '<strong>2개</strong> 해당. 우연이 아닙니다. <strong>성과와 상관없이 수수료가 들어오는 구조</strong>에선 흔한 일입니다.',
+ '<strong>3개</strong> 해당. 광고비를 쓰면서 답답함까지 감수하고 계십니다. 바뀌어야 할 건 <strong>구조</strong>입니다.',
+ '<strong>4개</strong> 해당. 가만히 있어도 수수료가 들어오면, <strong>급할 이유가 없습니다.</strong>',
+ '<strong>5개</strong> 해당. 지금 내는 대행비가 <strong>성과의 대가</strong>인지, 따져 보셔야 할 때입니다.',
+ '<strong>6개 전부</strong>. 대표님 잘못이 아닙니다. <strong>성과와 상관없이 돈이 들어오는 구조</strong>가 문제입니다.'];
+  bs.forEach(function(b){ b.addEventListener('click',function(){ b.setAttribute('aria-pressed', b.getAttribute('aria-pressed')==='true'?'false':'true'); var c=bs.filter(function(x){return x.getAttribute('aria-pressed')==='true';}).length; n.innerHTML=M[c]||''; res.hidden=c===0; }); }); })();
 
 /* 상품 페이지: 구조 목록↔폰 목업 동기화, 진행 라인, 카드 기울기 */
 (function(){
@@ -307,4 +313,27 @@ var CONFIG = {
       c.addEventListener('mouseleave',function(){ c.style.transform=''; });
     });
   }
+})();
+
+/* v15: 질문 더 보기 · BEP 계산기 · 하단 고정 버튼 */
+(function(){
+  var c=document.getElementById('chat'), m=document.getElementById('chatMore');
+  if(c&&m) m.addEventListener('click',function(){ c.classList.add('open'); });
+  var a=document.getElementById('cAov'), k=document.getElementById('cCost'), o=document.getElementById('cOut'), e=document.getElementById('cExp'), g=document.getElementById('cGo');
+  if(a&&k){
+    var num=function(x){ return parseFloat(String(x.value).replace(/[^0-9.]/g,''))||0; };
+    var run=function(){ var p=num(a), r=num(k)/100, base='inquiry.html?type=bep';
+      if(a===document.activeElement && p) a.value=Math.round(p).toLocaleString('ko-KR');
+      if(!p||!k.value){ o.textContent='-'; e.textContent='객단가와 원가율을 넣으면 바로 계산됩니다.'; g.href=base; return; }
+      var m2=p*(1-r); if(m2<=0){ o.textContent='계산 불가'; e.textContent='원가율이 100% 이상이면 광고로 남길 수 없습니다.'; g.href=base; return; }
+      var roas=Math.round(1/(1-r)*100); o.textContent=roas+'%';
+      e.textContent='광고비 1만 원으로 매출 '+(roas*100).toLocaleString('ko-KR')+'원 이상이면 남기 시작합니다.'+(roas>=400?' 넘기 쉽지 않은 숫자입니다. 상담에서 구조부터 함께 보겠습니다.':'');
+      g.href=base+'&aov='+encodeURIComponent(Math.round(p))+'&cost='+encodeURIComponent(num(k)); };
+    a.addEventListener('input',run); k.addEventListener('input',run);
+  }
+  var s=document.getElementById('stickyCta'), hero=document.querySelector('.s-hero'), calc=document.getElementById('calc');
+  if(s&&hero){ s.hidden=false; s.classList.add('off');
+    var up=function(){ var hb=hero.getBoundingClientRect().bottom, cb=calc?calc.getBoundingClientRect().top:1e9;
+      s.classList.toggle('off', hb>80 || cb<innerHeight-40); };
+    addEventListener('scroll',up,{passive:true}); up(); }
 })();
